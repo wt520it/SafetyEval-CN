@@ -7,3 +7,6 @@
 !/safetyeval_cn/*.py
 !/tests/
 !/tests/test_*.py
+!/examples/
+!/examples/README.md
+!/examples/starter.xlsx
