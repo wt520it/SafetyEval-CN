@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "SafetyEval-CN"
+version = "0.2.1"
+description = "生成式 AI 备案材料自查与批量安全策略检查工具"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = ["openpyxl==3.1.5"]
+
+[project.urls]
+Repository = "https://github.com/wt520it/SafetyEval-CN"
+
+[project.scripts]
+safetyeval-cn = "safetyeval_cn.cli:main"
+
+[tool.setuptools]
+packages = ["safetyeval_cn"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
